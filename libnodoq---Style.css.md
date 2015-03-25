@@ -1,4 +1,4 @@
-# Style.css Version 1.0 Features # 
+# Style.css Version 1.0 Features
 
 ***
 
